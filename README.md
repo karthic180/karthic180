@@ -18,6 +18,7 @@ https://www.credly.com/users/karthic2
 - **Salesforce Trailblazer:** [salesforce.com/trailblazer/karthic2](https://www.salesforce.com/trailblazer/karthic2)
 - **Credly Badges:** [credly.com/users/karthic2](https://www.credly.com/users/karthic2)
 -  **BI Portfolio:** [BI](https://www.github.com/karthic180/business-intelligence-portfolio)
+-  ** Salesforec ** [Salesforce] (https://github.com/karthic180/salesforce-genesys-agentforce/blob/fbf9c8d94b68aa0a68418caf125c3d805cefe1fd/README.md)
 ---
 
 ## Technical Skills
