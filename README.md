@@ -1,7 +1,4 @@
 # Hi, I'm Karthic 
-
-IT and CRM  with an interest in Salesforce Administration, IT Support, IAM, PAM, PIM, and Enterprise Solutions.
-
 ---
 
 ## Certifications
