@@ -1,8 +1,6 @@
 # Hi, I'm Karthic 
 
-IT and CRM professional with an interest in Salesforce Administration, IT Support, IAM, PAM, PIM, and Enterprise Solutions.
-
-Focused on CRM administration, business process automation, technical troubleshooting, user access management, security, data analytics, and improving business operations across Salesforce and Microsoft ecosystems.
+IT and CRM  with an interest in Salesforce Administration, IT Support, IAM, PAM, PIM, and Enterprise Solutions.
 
 ---
 
