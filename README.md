@@ -1,94 +1,72 @@
-# Hi, I'm Karthic 
+# Hi, I'm Karthic
+
+Salesforce Business Analyst, Administrator, and Systems Designer based in the UK (Right to Work, BPSS cleared). Certified as a Salesforce Business Analyst, Platform Administrator, and Agentforce Specialist.
+
 ---
 
-## Certifications
+## Certifications & Profiles
 
-https://www.salesforce.com/trailblazer/karthic2
----
-https://www.credly.com/users/karthic2
----
-## Portfolio
-
-- **Main Programming Portfolio:** [Programming](https://github.com/karthic180/Programming)
 - **Salesforce Trailblazer:** [salesforce.com/trailblazer/karthic2](https://www.salesforce.com/trailblazer/karthic2)
 - **Credly Badges:** [credly.com/users/karthic2](https://www.credly.com/users/karthic2)
--   [BI](https://www.github.com/karthic180/business-intelligence-portfolio)
--  [Salesforce](https://github.com/karthic180/salesforce-genesys-agentforce/blob/fbf9c8d94b68aa0a68418caf125c3d805cefe1fd/README.md)
+
+---
+
+## Portfolio
+
+- **Salesforce Solutions:** [salesforce-genesys-agentforce](https://github.com/karthic180/salesforce-genesys-agentforce)
+- **Business Intelligence:** [business-intelligence-portfolio](https://github.com/karthic180/business-intelligence-portfolio)
+- **Programming & Utilities:** [Programming](https://github.com/karthic180/Programming)
+
 ---
 
 ## Technical Skills
 
-### CRM & Business Applications
+### Salesforce Platform & Cloud
 
 <p align="left">
   <img src="https://img.shields.io/badge/Salesforce_CRM-00A1E0?style=flat&logo=salesforce&logoColor=white" />
   <img src="https://img.shields.io/badge/Salesforce_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" />
   <img src="https://img.shields.io/badge/Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" />
+  <img src="https://img.shields.io/badge/Experience_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" />
   <img src="https://img.shields.io/badge/Agentforce-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Platform-742774?style=flat&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat&logo=salesforce&logoColor=white" />
 </p>
 
-### Microsoft, IT Support & Identity Security
+### Automation, AI & Integration
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=flat&logo=microsoft365&logoColor=white" />
-  <img src="https://img.shields.io/badge/IT_Support-0078D4?style=flat&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/IAM-4051B5?style=flat" />
-  <img src="https://img.shields.io/badge/PAM-8E44AD?style=flat" />
-  <img src="https://img.shields.io/badge/PIM-6C3483?style=flat" />
-  <img src="https://img.shields.io/badge/MFA_&_SSO-2E86C1?style=flat" />
-  <img src="https://img.shields.io/badge/Access_Control-34495E?style=flat" />
-</p>
-
-### IT Operations & Administration
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Technical_Support-0078D4?style=flat" />
-  <img src="https://img.shields.io/badge/User_Administration-34495E?style=flat" />
-  <img src="https://img.shields.io/badge/Incident_Management-16A085?style=flat" />
-  <img src="https://img.shields.io/badge/Troubleshooting-E67E22?style=flat" />
-  <img src="https://img.shields.io/badge/IT_Security-2C3E50?style=flat" />
-  <img src="https://img.shields.io/badge/Access_Provisioning-5B2C6F?style=flat" />
-</p>
-
-### Automation, AI & Productivity
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=microsoftpowerautomate&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Apps-742774?style=flat&logo=powerapps&logoColor=white" />
   <img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Copilot-0078D4?style=flat&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Process_Automation-27AE60?style=flat" />
+  <img src="https://img.shields.io/badge/Entitlements_&_SLAs-00A1E0?style=flat&logo=salesforce&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_&_JSON-34495E?style=flat" />
+  <img src="https://img.shields.io/badge/Prompt_&_Guardrail_Design-2C3E50?style=flat" />
+  <img src="https://img.shields.io/badge/UAT_&_Release_Readiness-16A085?style=flat" />
 </p>
 
-### Data Analytics & Reporting
+### Security, Access & Governance
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Security_&_Sharing_Model-2C3E50?style=flat" />
+  <img src="https://img.shields.io/badge/IAM_&_SSO-4051B5?style=flat" />
+  <img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Audit_&_Compliance-34495E?style=flat" />
+</p>
+
+### Data, Reporting & Delivery
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat&logo=salesforce&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-336791?style=flat" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Query-742774?style=flat" />
-  <img src="https://img.shields.io/badge/Data_Analytics-2980B9?style=flat" />
-  <img src="https://img.shields.io/badge/Enterprise_Reporting-16A085?style=flat" />
+  <img src="https://img.shields.io/badge/Excel_Reconciliation-217346?style=flat" />
+  <img src="https://img.shields.io/badge/Jira_&_Confluence-0052CC?style=flat&logo=jira&logoColor=white" />
 </p>
 
 ---
 
-## Core Areas of Interest
+## Core Focus Areas
 
-- Salesforce CRM Administration & Configuration
-- Service Cloud & Agentforce
-- Microsoft 365 Administration
-- IT Support & Technical Troubleshooting
-- Identity & Access Management (IAM)
-- Privileged Access Management (PAM)
-- Privileged Identity Management (PIM)
-- User Lifecycle Management & Access Provisioning
-- Authentication, Authorisation, MFA & SSO
-- Business Process Automation
-- Data Analytics & Enterprise Reporting
-- IT Operations, Security & Continuous Improvement
-
----
+- Salesforce Business Analysis, Requirements & Acceptance Criteria
+- CRM Administration, Security Models & User Lifecycle Governance
+- Service Cloud, Experience Cloud & Omni-Channel Routing
+- Declarative Automation with Salesforce Flow & Entitlement Milestones
+- Agentforce Grounding, Fallback Guardrails & Service Enablement
+- Pre-Release Data Reconciliation, UAT & Agile Delivery
