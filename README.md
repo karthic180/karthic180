@@ -1,7 +1,6 @@
 # Hi, I'm Karthic
 
-Salesforce Business Analyst, Administrator, and Systems Designer based in the UK (Right to Work, BPSS cleared). Certified as a Salesforce Business Analyst, Platform Administrator, and Agentforce Specialist.
-
+Salesforce Business Analyst, Administrator, and Systems Designer
 ---
 
 ## Certifications & Profiles
