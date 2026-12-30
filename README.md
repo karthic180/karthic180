@@ -23,14 +23,18 @@ Agentforce and AI-enabled service experiences
 Human agent escalation and AI guardrails
 
 **Supporting Technical Projects**
-[Business Intelligence Portfolio](https://github.com/karthic180/business-intelligence-portfolio)
-[Programming & Utilities](https://github.com/karthic180/Programming)
+
+[Business Intelligence Portfolio]
+(https://github.com/karthic180/business-intelligence-portfolio)
+
+[Programming & Utilities]
+(https://github.com/karthic180/Programming)
 
 **Certifications & Professional Profiles**
-[Salesforce Trailblazer](https://www.salesforce.com/trailblazer/karthic2)
-[Credly](https://www.credly.com/users/karthic2/badges/credly)
 
-
+- Salesforce Trailblazer (https://www.salesforce.com/trailblazer/karthic2)
+- Credly (https://www.credly.com/users/karthic2/badges/credly)
+- 
 **Core Salesforce Service Cloud Expertise**
 
 1. Case Management & Service Operations
