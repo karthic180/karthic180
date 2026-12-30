@@ -1,71 +1,148 @@
-# Hi, I'm Karthic
+Hi, I'm Karthic 
+Salesforce Service Cloud Functional Consultant
 
-Salesforce Business Analyst, Administrator, and Systems Designer
----
+Business Analyst | Salesforce Administrator | Service Solutions Designer
 
-## Certifications & Profiles
+I specialise in Salesforce Service Cloud, customer service transformation, functional solution design and CRM administration.
 
-- **Salesforce Trailblazer:** [salesforce.com/trailblazer/karthic2](https://www.salesforce.com/trailblazer/karthic2)
-- **Credly Badges:** [credly.com/users/karthic2](https://www.credly.com/users/karthic2)
+My focus is on designing and enabling efficient customer service operations using Salesforce Service Cloud, combining business analysis, platform configuration, service process automation, contact centre integration and AI-powered service capabilities.
 
----
+I focus on translating business requirements into practical Salesforce solutions that improve case management, agent productivity, customer experience and operational efficiency.
 
-## Portfolio
-
-- **Salesforce:** [salesforce-genesys-agentforce](https://github.com/karthic180/salesforce-genesys-agentforce)
-- **Business Intelligence:** [business-intelligence-portfolio](https://github.com/karthic180/business-intelligence-portfolio)
-- **Programming & Utilities:** [Programming](https://github.com/karthic180/Programming)
-
----
-
-## Technical Skills
-
-### Salesforce Platform & Cloud
+Core Salesforce Service Cloud Expertise
+1. Case Management & Service Operations
+Salesforce Case Management and lifecycle configuration
+Case creation, classification and prioritisation
+Case assignment rules and escalation processes
+Queues and ownership management
+Email-to-Case and Web-to-Case
+Case status, closure and resolution processes
+Service Console configuration
+Customer service process optimisation
+2. Omni-Channel & Agent Productivity
+Salesforce Omni-Channel configuration
+Queue-based work distribution
+Routing configurations and routing priorities
+Skills-based routing concepts
+Agent capacity and workload management
+Presence statuses and service availability
+Supervisor visibility and service operations
+Agent experience optimisation
+3. Entitlements, SLAs & Service Level Management
+Entitlement management
+Service contracts and entitlement processes
+Milestone configuration
+SLA tracking and monitoring
+Business hours and escalation management
+First response and resolution targets
+Service compliance and operational reporting
+4. Contact Centre & Genesys Integration
+Salesforce and Genesys integration concepts
+CTI and Computer Telephony Integration
+Screen pop and customer identification
+Call and interaction context
+Contact centre agent workflows
+Customer interaction visibility
+Omni-Channel and contact centre workflow alignment
+Integrated customer service experiences
+5. Salesforce Flow & Service Automation
+Record-triggered flows
+Screen flows for service operations
+Case lifecycle automation
+Assignment and escalation automation
+Notifications and approval processes
+Business rules and exception handling
+Declarative solution design
+Automation troubleshooting and validation
+6. Agentforce & AI-Enabled Customer Service
+Agentforce service use cases
+Service agent design considerations
+Agent topics and instructions
+Prompt design and grounding
+AI response guardrails
+Fallback and exception handling
+Human agent escalation
+AI-enabled customer service workflows
+7. Service Cloud Security & Governance
+Profiles and permission sets
+Role hierarchy and sharing rules
+Case access and visibility
+Queue membership and access management
+User provisioning and lifecycle governance
+Identity and access management
+Single Sign-On and Microsoft Entra ID concepts
+Audit and compliance considerations
+8. Business Analysis, Testing & Delivery
+Stakeholder engagement and requirements gathering
+Functional requirements and user stories
+As-Is and To-Be process mapping
+Functional solution specifications
+Acceptance criteria and business rules
+UAT planning and execution
+Defect management
+Data reconciliation and validation
+Release readiness and Agile delivery
+Salesforce Technology Stack
+Service Cloud & Customer Service
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Salesforce_CRM-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Salesforce_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Experience_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agentforce-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Salesforce_Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Case_Management-00A1E0?style=flat" />
+<img src="https://img.shields.io/badge/Service_Console-00A1E0?style=flat" />
+<img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat" />
+<img src="https://img.shields.io/badge/Entitlements_&_SLAs-00A1E0?style=flat" />
+<img src="https://img.shields.io/badge/Knowledge-00A1E0?style=flat" />
 </p>
 
-### Automation, AI & Integration
+Contact Centre & AI
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/Entitlements_&_SLAs-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_&_JSON-34495E?style=flat" />
-  <img src="https://img.shields.io/badge/Prompt_&_Guardrail_Design-2C3E50?style=flat" />
-  <img src="https://img.shields.io/badge/UAT_&_Release_Readiness-16A085?style=flat" />
+<img src="https://img.shields.io/badge/Genesys_Integration-FF4F00?style=flat" />
+<img src="https://img.shields.io/badge/CTI-34495E?style=flat" />
+<img src="https://img.shields.io/badge/Agentforce-00A1E0?style=flat&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Guardrails-34495E?style=flat" />
+<img src="https://img.shields.io/badge/Service_Automation-00A1E0?style=flat" />
 </p>
 
-### Security, Access & Governance
+Salesforce Administration & Automation
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Security_&_Sharing_Model-2C3E50?style=flat" />
-  <img src="https://img.shields.io/badge/IAM_&_SSO-4051B5?style=flat" />
-  <img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Audit_&_Compliance-34495E?style=flat" />
+<img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/CRM_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Security_&_Sharing-34495E?style=flat" />
+<img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat" />
+<img src="https://img.shields.io/badge/REST_&_JSON-34495E?style=flat" />
 </p>
 
-### Data, Reporting & Delivery
+Business Analysis & Delivery
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat" />
-  <img src="https://img.shields.io/badge/Excel_Reconciliation-217346?style=flat" />
-  <img src="https://img.shields.io/badge/Jira_&_Confluence-0052CC?style=flat&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/Requirements_Analysis-16A085?style=flat" />
+<img src="https://img.shields.io/badge/Functional_Design-16A085?style=flat" />
+<img src="https://img.shields.io/badge/UAT_&_Testing-16A085?style=flat" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/Confluence-0052CC?style=flat&logo=confluence&logoColor=white" />
 </p>
 
----
+Salesforce Portfolio
+Primary Salesforce Project
 
-## Core Focus Areas
+Salesforce – Genesys & Agentforce Integration
 
-- Salesforce Business Analysis, Requirements & Acceptance Criteria
-- CRM Administration, Security Models & User Lifecycle Governance
-- Service Cloud, Experience Cloud & Omni-Channel Routing
-- Declarative Automation with Salesforce Flow & Entitlement Milestones
-- Agentforce Grounding, Fallback Guardrails & Service Enablement
-- Pre-Release Data Reconciliation, UAT & Agile Delivery
+Exploring integrated customer service solutions involving Salesforce Service Cloud, contact centre capabilities, Genesys and Agentforce.
+
+Supporting Technical Projects
+Business Intelligence Portfolio
+Programming & Utilities
+Certifications & Professional Profiles
+Salesforce Trailblazer: https://www.salesforce.com/trailblazer/karthic2
+Credly Certifications: https://www.credly.com/users/karthic2
+My Salesforce Service Cloud Delivery Approach
+Discover: Understand customer service operations, stakeholders and business objectives.
+Analyse: Identify service process gaps, requirements and operational challenges.
+Design: Define Salesforce Service Cloud functional solutions and integration requirements.
+Configure: Implement case management, Omni-Channel, automation and security.
+Validate: Perform functional testing, UAT and business process validation.
+Deliver: Support deployment, release readiness, documentation and continuous improvement.
+
+My professional focus: Designing business-aligned Salesforce Service Cloud solutions that improve customer experience, streamline service operations and empower customer service agents.
