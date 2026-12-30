@@ -12,7 +12,7 @@ Salesforce Business Analyst, Administrator, and Systems Designer
 
 ## Portfolio
 
-- **Salesforce Solutions:** [salesforce-genesys-agentforce](https://github.com/karthic180/salesforce-genesys-agentforce)
+- **Salesforce:** [salesforce-genesys-agentforce](https://github.com/karthic180/salesforce-genesys-agentforce)
 - **Business Intelligence:** [business-intelligence-portfolio](https://github.com/karthic180/business-intelligence-portfolio)
 - **Programming & Utilities:** [Programming](https://github.com/karthic180/Programming)
 
