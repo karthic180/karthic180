@@ -11,7 +11,10 @@ I translate business requirements into practical Salesforce solutions that impro
 **Salesforce Portfolio**
 Primary Salesforce Project
 
-[Salesforce – Genesys & Agentforce Integration](https://github.com/karthic180/salesforce-genesys-agentforce)
+[Salesforce – Service Cloud](https://github.com/karthic180/salesforce-genesys-agentforce)
+
+
+
 
 Exploring integrated customer service solutions involving:
 
