@@ -1,15 +1,38 @@
-Hi, I'm Karthic 
+Hi, I'm Karthic
 Salesforce Service Cloud Functional Consultant
-
 Business Analyst | Salesforce Administrator | Service Solutions Designer
 
 I specialise in Salesforce Service Cloud, customer service transformation, functional solution design and CRM administration.
 
 My focus is on designing and enabling efficient customer service operations using Salesforce Service Cloud, combining business analysis, platform configuration, service process automation, contact centre integration and AI-powered service capabilities.
 
-I focus on translating business requirements into practical Salesforce solutions that improve case management, agent productivity, customer experience and operational efficiency.
+I translate business requirements into practical Salesforce solutions that improve case management, agent productivity, customer experience and operational efficiency.
 
-Core Salesforce Service Cloud Expertise
+**Salesforce Portfolio**
+Primary Salesforce Project
+
+[Salesforce – Genesys & Agentforce Integration](https://github.com/karthic180/salesforce-genesys-agentforce)
+
+Exploring integrated customer service solutions involving:
+
+Salesforce Service Cloud
+Genesys contact centre capabilities
+CTI and customer interaction context
+Omni-Channel agent workflows
+Agentforce and AI-enabled service experiences
+Human agent escalation and AI guardrails
+
+**Supporting Technical Projects**
+[Business Intelligence Portfolio](https://github.com/karthic180/business-intelligence-portfolio)
+[Programming & Utilities](https://github.com/karthic180/Programming)
+
+**Certifications & Professional Profiles**
+[Salesforce Trailblazer](https://www.salesforce.com/trailblazer/karthic2)
+[Credly](https://www.credly.com/users/karthic2/badges/credly)
+
+
+**Core Salesforce Service Cloud Expertise**
+
 1. Case Management & Service Operations
 Salesforce Case Management and lifecycle configuration
 Case creation, classification and prioritisation
@@ -19,7 +42,8 @@ Email-to-Case and Web-to-Case
 Case status, closure and resolution processes
 Service Console configuration
 Customer service process optimisation
-2. Omni-Channel & Agent Productivity
+
+3. Omni-Channel & Agent Productivity
 Salesforce Omni-Channel configuration
 Queue-based work distribution
 Routing configurations and routing priorities
@@ -28,7 +52,8 @@ Agent capacity and workload management
 Presence statuses and service availability
 Supervisor visibility and service operations
 Agent experience optimisation
-3. Entitlements, SLAs & Service Level Management
+
+4. Entitlements, SLAs & Service Level Management
 Entitlement management
 Service contracts and entitlement processes
 Milestone configuration
@@ -36,7 +61,9 @@ SLA tracking and monitoring
 Business hours and escalation management
 First response and resolution targets
 Service compliance and operational reporting
-4. Contact Centre & Genesys Integration
+
+
+6. Contact Centre & Genesys Integration
 Salesforce and Genesys integration concepts
 CTI and Computer Telephony Integration
 Screen pop and customer identification
@@ -45,7 +72,9 @@ Contact centre agent workflows
 Customer interaction visibility
 Omni-Channel and contact centre workflow alignment
 Integrated customer service experiences
-5. Salesforce Flow & Service Automation
+
+
+7. Salesforce Flow & Service Automation
 Record-triggered flows
 Screen flows for service operations
 Case lifecycle automation
@@ -54,7 +83,9 @@ Notifications and approval processes
 Business rules and exception handling
 Declarative solution design
 Automation troubleshooting and validation
-6. Agentforce & AI-Enabled Customer Service
+
+
+9. Agentforce & AI-Enabled Customer Service
 Agentforce service use cases
 Service agent design considerations
 Agent topics and instructions
@@ -63,7 +94,9 @@ AI response guardrails
 Fallback and exception handling
 Human agent escalation
 AI-enabled customer service workflows
-7. Service Cloud Security & Governance
+
+
+11. Service Cloud Security & Governance
 Profiles and permission sets
 Role hierarchy and sharing rules
 Case access and visibility
@@ -72,7 +105,9 @@ User provisioning and lifecycle governance
 Identity and access management
 Single Sign-On and Microsoft Entra ID concepts
 Audit and compliance considerations
-8. Business Analysis, Testing & Delivery
+
+
+13. Business Analysis, Testing & Delivery
 Stakeholder engagement and requirements gathering
 Functional requirements and user stories
 As-Is and To-Be process mapping
@@ -82,8 +117,10 @@ UAT planning and execution
 Defect management
 Data reconciliation and validation
 Release readiness and Agile delivery
-Salesforce Technology Stack
-Service Cloud & Customer Service
+
+
+**Salesforce Technology Stack**
+**Salesforce Service Cloud & Customer Service**
 
 <p align="left">
 <img src="https://img.shields.io/badge/Salesforce_Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" />
@@ -94,7 +131,7 @@ Service Cloud & Customer Service
 <img src="https://img.shields.io/badge/Knowledge-00A1E0?style=flat" />
 </p>
 
-Contact Centre & AI
+**Contact Centre & AI**
 
 <p align="left">
 <img src="https://img.shields.io/badge/Genesys_Integration-FF4F00?style=flat" />
@@ -104,7 +141,7 @@ Contact Centre & AI
 <img src="https://img.shields.io/badge/Service_Automation-00A1E0?style=flat" />
 </p>
 
-Salesforce Administration & Automation
+**Salesforce Administration & Automation**
 
 <p align="left">
 <img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" />
@@ -114,7 +151,7 @@ Salesforce Administration & Automation
 <img src="https://img.shields.io/badge/REST_&_JSON-34495E?style=flat" />
 </p>
 
-Business Analysis & Delivery
+**Business Analysis & Delivery**
 
 <p align="left">
 <img src="https://img.shields.io/badge/Requirements_Analysis-16A085?style=flat" />
@@ -124,25 +161,22 @@ Business Analysis & Delivery
 <img src="https://img.shields.io/badge/Confluence-0052CC?style=flat&logo=confluence&logoColor=white" />
 </p>
 
-Salesforce Portfolio
-Primary Salesforce Project
+**My Salesforce Service Cloud Delivery Approach**
 
-Salesforce – Genesys & Agentforce Integration
+Discover	Understand customer service operations, stakeholders and business objectives.
 
-Exploring integrated customer service solutions involving Salesforce Service Cloud, contact centre capabilities, Genesys and Agentforce.
+Analyse	Identify service process gaps, requirements and operational challenges.
 
-Supporting Technical Projects
-Business Intelligence Portfolio
-Programming & Utilities
-Certifications & Professional Profiles
-Salesforce Trailblazer: https://www.salesforce.com/trailblazer/karthic2
-Credly Certifications: https://www.credly.com/users/karthic2
-My Salesforce Service Cloud Delivery Approach
-Discover: Understand customer service operations, stakeholders and business objectives.
-Analyse: Identify service process gaps, requirements and operational challenges.
-Design: Define Salesforce Service Cloud functional solutions and integration requirements.
-Configure: Implement case management, Omni-Channel, automation and security.
-Validate: Perform functional testing, UAT and business process validation.
-Deliver: Support deployment, release readiness, documentation and continuous improvement.
+Design	Define Salesforce Service Cloud functional solutions and integration requirements.
 
-My professional focus: Designing business-aligned Salesforce Service Cloud solutions that improve customer experience, streamline service operations and empower customer service agents.
+Configure	Implement case management, Omni-Channel, automation and security.
+
+Validate	Perform functional testing, UAT and business process validation.
+
+Deliver	Support deployment, release readiness, documentation and continuous improvement.
+Professional Focus
+
+Designing business-aligned Salesforce Service Cloud solutions that improve customer experience, streamline service operations and empower customer service agents.
+
+**Areas of Interest**
+Salesforce Service Cloud | Genesys Integration | Agentforce | Customer Service Transformation | Functional Solution Design
