@@ -9,31 +9,49 @@ I specialise in Salesforce , customer service transformation, functional solutio
 ---
 **Tech Stack**
 
-Salesforce Service Cloud & Customer Service
+Salesforce & CRM Technologies
 
 <p align="left">
-<img src="https://img.shields.io/badge/Salesforce_Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Service Cloud" />
-<img src="https://img.shields.io/badge/Case_Management-00A1E0?style=flat" alt="Case Management" />
-<img src="https://img.shields.io/badge/Service_Console-00A1E0?style=flat" alt="Service Console" />
-<img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat" alt="Omni-Channel" />
-<img src="https://img.shields.io/badge/Knowledge-00A1E0?style=flat" alt="Knowledge" />
-</p>
-
-Contact Centre & AI
-
-<p align="left">
-<img src="https://img.shields.io/badge/CTI-34495E?style=flat" alt="CTI" />
-<img src="https://img.shields.io/badge/Agentforce-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Agentforce" />
-<img src="https://img.shields.io/badge/AI_Guardrails-34495E?style=flat" alt="AI Guardrails" />
-<img src="https://img.shields.io/badge/Service_Automation-00A1E0?style=flat" alt="Service Automation" />
-</p>
-
-Salesforce Administration & Automation
-
-<p align="left">
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce" />
+<img src="https://img.shields.io/badge/Salesforce_CRM-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce CRM" />
+<img src="https://img.shields.io/badge/Salesforce_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Administration" />
+<img src="https://img.shields.io/badge/Salesforce_Configuration-00A1E0?style=flat" alt="Salesforce Configuration" />
+<img src="https://img.shields.io/badge/Salesforce_Automation-00A1E0?style=flat" alt="Salesforce Automation" />
 <img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Flow" />
-<img src="https://img.shields.io/badge/CRM_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="CRM Administration" />
+<img src="https://img.shields.io/badge/Salesforce_Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Service Cloud" />
+<img src="https://img.shields.io/badge/Salesforce_Sales_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Sales Cloud" />
+<img src="https://img.shields.io/badge/CRM_Management-00A1E0?style=flat" alt="CRM Management" />
+<img src="https://img.shields.io/badge/Case_Management-00A1E0?style=flat" alt="Case Management" />
+<img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat" alt="Omni-Channel" />
 <img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat" alt="SOQL" />
+<img src="https://img.shields.io/badge/Customer_Service-00A1E0?style=flat" alt="Customer Service" />
+<img src="https://img.shields.io/badge/Agentforce-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Agentforce" />
+</p>
+Cloud Computing & Cloud Platforms
+
+<p align="left">
+<img src="https://img.shields.io/badge/AWS_Cloud-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="AWS Cloud" />
+<img src="https://img.shields.io/badge/AWS_SageMaker-FF9900?style=flat&logo=amazonsagemaker&logoColor=white" alt="AWS SageMaker" />
+<img src="https://img.shields.io/badge/AWS_AI-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="AWS AI" />
+<img src="https://img.shields.io/badge/Google_Cloud_Platform-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud Platform" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/Cloud_Computing-34495E?style=flat" alt="Cloud Computing" />
+</p>
+
+Google Cloud, Data Analytics & Big Data
+
+<p align="left">
+<img src="https://img.shields.io/badge/Google_Data_Analytics-4285F4?style=flat&logo=googleanalytics&logoColor=white" alt="Google Data Analytics" />
+<img src="https://img.shields.io/badge/Google_BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white" alt="Google BigQuery" />
+<img src="https://img.shields.io/badge/Google_Bigtable-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Bigtable" />
+</p>
+
+Cloud Security & Identity Management
+
+<p align="left">
+<img src="https://img.shields.io/badge/Cloud_IAM-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Cloud IAM" />
+<img src="https://img.shields.io/badge/PAM-34495E?style=flat" alt="Privileged Access Management" />
+<img src="https://img.shields.io/badge/AWS_IAM-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="AWS IAM" />
 </p>
 
 Data & Business Intelligence
@@ -56,9 +74,11 @@ Business Analysis & Delivery
 Microsoft Office & Productivity
 
 <p align="left">
+<img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=flat&logo=microsoftword&logoColor=white" alt="Microsoft Word" />
+<img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" />
 <img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat&logo=microsoftpowerpoint&logoColor=white" alt="Microsoft PowerPoint" />
 </p>
----
+
 
 ##  Featured Salesforce Portfolio
 
