@@ -34,7 +34,6 @@ Cloud Computing & Cloud Platforms
 <img src="https://img.shields.io/badge/AWS_SageMaker-FF9900?style=flat&logo=amazonsagemaker&logoColor=white" alt="AWS SageMaker" />
 <img src="https://img.shields.io/badge/AWS_AI-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="AWS AI" />
 <img src="https://img.shields.io/badge/Google_Cloud_Platform-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud Platform" />
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud" />
 <img src="https://img.shields.io/badge/Cloud_Computing-34495E?style=flat" alt="Cloud Computing" />
 </p>
 
@@ -74,9 +73,7 @@ Business Analysis & Delivery
 Microsoft Office & Productivity
 
 <p align="left">
-<img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=flat&logo=microsoftword&logoColor=white" alt="Microsoft Word" />
 <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" />
-<img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat&logo=microsoftpowerpoint&logoColor=white" alt="Microsoft PowerPoint" />
 </p>
 
 
