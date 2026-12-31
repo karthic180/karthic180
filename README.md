@@ -62,8 +62,7 @@ Microsoft Office & Productivity
 
 ##  Featured Salesforce Portfolio
 
-### **[Salesforce – Service Cloud Demo](https://github.com/karthic180/salesforce-service-demo)**
-End-to-end UK Retail Banking customer service solution featuring Genesys IVR triage, Agentforce deflection, and a zero-login Experience Cloud portal.
+### **[CRM](https://github.com/karthic180/crm-portfolio)**
 
 * **Service Cloud & Omnichannel Operations:** Lightning Service Console configuration, skills-based Omni-Channel routing, queue management, automated SLA/entitlement milestones, and Knowledge Base lifecycle management.
 * **Contact Centre & Agentforce AI:** Autonomous Service Agent with custom topics and actions, Einstein Trust Layer guardrails, Genesys Cloud CTI screen-pop workflows, and automated post-call wrap-up.
