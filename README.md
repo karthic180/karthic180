@@ -87,9 +87,8 @@ Microsoft Office & Productivity
 * **Business Analysis & Agile Delivery:** BPMN process maps, user stories with acceptance criteria, Functional Specification Documents (FSD), UAT test scripts, and release checklists.
 
 ### Supporting Technical Portfolios
-* **[Business Intelligence Portfolio](https://github.com/karthic180/business-intelligence-portfolio)** — Enterprise dashboards, star-schema data modelling, and executive KPI reporting across Power BI, Tableau, Looker Studio, and SQL.
-* **[Programming & Utilities](https://github.com/karthic180/Programming)** — Python, Java, HTML, and Android Jetpack Glance utility applications.
-
+* **[Business Intelligence Portfolio](https://github.com/karthic180/business-intelligence-portfolio)** 
+* **[Programming](https://github.com/karthic180/Programming)** 
 ---
 
 ## Core Service Cloud Expertise
