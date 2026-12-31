@@ -7,41 +7,57 @@ Business Analyst | Salesforce Administrator | Service Solutions Designer
 I specialise in Salesforce , customer service transformation, functional solution design, and CRM administration. My focus is on translating business requirements into practical, scalable Salesforce solutions—combining business analysis, platform configuration, service automation, contact centre integration, and AI-powered service capabilities to improve agent productivity and customer experience.
 
 ---
+**Tech Stack**
 
-##  Salesforce Tech Stack
+Salesforce Service Cloud & Customer Service
 
-**Salesforce Service Cloud & Customer Service**
 <p align="left">
-  <img src="https://img.shields.io/badge/Salesforce_Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Service Cloud" />
-  <img src="https://img.shields.io/badge/Case_Management-00A1E0?style=flat" alt="Case Management" />
-  <img src="https://img.shields.io/badge/Service_Console-00A1E0?style=flat" alt="Service Console" />
-  <img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat" alt="Omni-Channel" />
-  <img src="https://img.shields.io/badge/Knowledge-00A1E0?style=flat" alt="Knowledge" />
+<img src="https://img.shields.io/badge/Salesforce_Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Service Cloud" />
+<img src="https://img.shields.io/badge/Case_Management-00A1E0?style=flat" alt="Case Management" />
+<img src="https://img.shields.io/badge/Service_Console-00A1E0?style=flat" alt="Service Console" />
+<img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat" alt="Omni-Channel" />
+<img src="https://img.shields.io/badge/Knowledge-00A1E0?style=flat" alt="Knowledge" />
 </p>
 
-**Contact Centre & AI**
+Contact Centre & AI
+
 <p align="left">
-  <img src="https://img.shields.io/badge/CTI-34495E?style=flat" alt="CTI" />
-  <img src="https://img.shields.io/badge/Agentforce-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Agentforce" />
-  <img src="https://img.shields.io/badge/AI_Guardrails-34495E?style=flat" alt="AI Guardrails" />
-  <img src="https://img.shields.io/badge/Service_Automation-00A1E0?style=flat" alt="Service Automation" />
+<img src="https://img.shields.io/badge/CTI-34495E?style=flat" alt="CTI" />
+<img src="https://img.shields.io/badge/Agentforce-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Agentforce" />
+<img src="https://img.shields.io/badge/AI_Guardrails-34495E?style=flat" alt="AI Guardrails" />
+<img src="https://img.shields.io/badge/Service_Automation-00A1E0?style=flat" alt="Service Automation" />
 </p>
 
-**Salesforce Administration & Automation**
+Salesforce Administration & Automation
+
 <p align="left">
-  <img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Flow" />
-  <img src="https://img.shields.io/badge/CRM_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="CRM Administration" />
-  <img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat" alt="SOQL" />
+<img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="Salesforce Flow" />
+<img src="https://img.shields.io/badge/CRM_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" alt="CRM Administration" />
+<img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat" alt="SOQL" />
 </p>
 
-**Business Analysis & Delivery**
+Data & Business Intelligence
+
 <p align="left">
-  <img src="https://img.shields.io/badge/Requirements_Analysis-16A085?style=flat" alt="Requirements Analysis" />
-  <img src="https://img.shields.io/badge/Functional_Design-16A085?style=flat" alt="Functional Design" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Confluence-0052CC?style=flat&logo=confluence&logoColor=white" alt="Confluence" />
+<img src="https://img.shields.io/badge/Microsoft_Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Microsoft Power BI" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
+Business Analysis & Delivery
+
+<p align="left">
+<img src="https://img.shields.io/badge/Requirements_Analysis-16A085?style=flat" alt="Requirements Analysis" />
+<img src="https://img.shields.io/badge/Functional_Design-16A085?style=flat" alt="Functional Design" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Confluence-0052CC?style=flat&logo=confluence&logoColor=white" alt="Confluence" />
+</p>
+
+Microsoft Office & Productivity
+
+<p align="left">
+<img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=flat&logo=microsoftpowerpoint&logoColor=white" alt="Microsoft PowerPoint" />
+</p>
 ---
 
 ##  Featured Salesforce Portfolio
