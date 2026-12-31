@@ -8,14 +8,11 @@ My focus is on designing and enabling efficient customer service operations usin
 
 I translate business requirements into practical Salesforce solutions that improve case management, agent productivity, customer experience and operational efficiency.
 
-**Salesforce Portfolio**
-Primary Salesforce Project
+## Salesforce Portfolio
 
-[Salesforce – Service Cloud](https://github.com/karthic180/salesforce-service-demo)
-[Salesforce – Sales Cloud](https://github.com/karthic180/salesforce-sales-demo)
-
-
-
+**Primary Salesforce Projects**
+- **[Salesforce – Service Cloud](https://github.com/karthic180/salesforce-service-demo)** — UK Retail Banking Genesys IVR triage, Agentforce deflection, and zero-login Experience Cloud portal.
+- **[Salesforce – Sales Cloud](https://github.com/karthic180/salesforce-sales-demo)** — Speed-to-Lead automation, dynamic Opportunity pages, executive dashboard, and interactive B2B Deal Simulator.
 
 Exploring integrated customer service solutions involving:
 
