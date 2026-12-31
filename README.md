@@ -2,6 +2,9 @@ Hi, I'm Karthic
 Salesforce Service Cloud Functional Consultant
 Business Analyst | Salesforce Administrator | Service Solutions Designer
 
+[My Salesforce Profile](https://www.salesforce.com/trailblazer/karthic2)
+
+
 I specialise in Salesforce Service Cloud, customer service transformation, functional solution design and CRM administration.
 
 My focus is on designing and enabling efficient customer service operations using Salesforce Service Cloud, combining business analysis, platform configuration, service process automation, contact centre integration and AI-powered service capabilities.
