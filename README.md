@@ -11,7 +11,8 @@ I translate business requirements into practical Salesforce solutions that impro
 **Salesforce Portfolio**
 Primary Salesforce Project
 
-[Salesforce – Service Cloud](https://github.com/karthic180/salesforce-genesys-agentforce)
+[Salesforce – Service Cloud](https://github.com/karthic180/salesforce-service-demo)
+[Salesforce – Sales Cloud](https://github.com/karthic180/salesforce-sales-demo)
 
 
 
